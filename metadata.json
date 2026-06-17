@@ -1,0 +1,6 @@
+{
+  "name": "Barakat Medical Store",
+  "description": "A professional Pharmacy POS & Management System for Barakat Medical Store, Quetta, Balochistan, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
